@@ -1,11 +1,13 @@
+package JAVA;
+
 import java.util.HashMap;
 import java.util.Map;
 
 public class MorseCode {
 
     public static String decode(String morseCode) {
-        // you can use the preloaded MorseCode:
-        // char letter = MorseCode.get(morse)
+        // you can use the preloaded JAVA.JAVA.MorseCode:
+        // char letter = JAVA.JAVA.MorseCode.get(morse)
 
         Map<String, String> morseMap = new HashMap<>();
 

@@ -1,3 +1,5 @@
+package JAVA;
+
 public class ArrayDiff {
 
     public static int[] arrayDiff(int[] a, int[] b) {
@@ -32,6 +34,7 @@ public class ArrayDiff {
         return resultatet;
     }
 
+    //
     public static void main(String[] args) {
 
         int[] a = arrayDiff(new int[]{1, 2,3,4,5}, new int[]{4,1,1,4,5,5,2});

@@ -1,3 +1,5 @@
+package JAVA;
+
 import java.util.ArrayList;
 
 public class SentenceOrder {
