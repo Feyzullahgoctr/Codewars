@@ -6,8 +6,8 @@ import java.util.Map;
 public class MorseCode {
 
     public static String decode(String morseCode) {
-        // you can use the preloaded JAVA.MorseCode:
-        // char letter = JAVA.MorseCode.get(morse)
+        // you can use the preloaded JAVA.JAVA.MorseCode:
+        // char letter = JAVA.JAVA.MorseCode.get(morse)
 
         Map<String, String> morseMap = new HashMap<>();
 
