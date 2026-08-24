@@ -1,3 +1,5 @@
+package JAVA;
+
 public class SpinWords {
 
     public String spinWords(String sentence) {

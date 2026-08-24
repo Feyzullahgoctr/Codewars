@@ -1,3 +1,5 @@
+package JAVA;
+
 public class Fibonacci {
 
     public static long[] productFib(long prod) {

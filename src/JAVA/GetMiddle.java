@@ -1,3 +1,5 @@
+package JAVA;
+
 public class GetMiddle {
 
     public static String getMiddle(String word) {

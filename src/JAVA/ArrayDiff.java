@@ -1,3 +1,5 @@
+package JAVA;
+
 public class ArrayDiff {
 
     public static int[] arrayDiff(int[] a, int[] b) {
